@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Carpenter Services</title>
+    <link rel="stylesheet" href="index.css">
+    <style>
+        /* Smooth Scrolling */
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* Image Modal Styles */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            overflow: auto;
+            background-color: rgba(0, 0, 0, 0.8);
+            justify-content: center;
+            align-items: center;
+        }
+
+        .modal-content {
+            margin: auto;
+            display: block;
+            max-width: 80%;
+            max-height: 80%;
+        }
+
+        .modal-close {
+            position: absolute;
+            top: 20px;
+            right: 35px;
+            color: #f1f1f1;
+            font-size: 40px;
+            font-weight: bold;
+            transition: 0.3s;
+            cursor: pointer;
+        }
+
+        .modal-close:hover,
+        .modal-close:focus {
+            color: #bbb;
+            text-decoration: none;
+        }
+
+        /* Back to Top Button Styles */
+        #back-to-top-btn {
+            display: none;
+            position: fixed;
+            bottom: 20px;
+            right: 30px;
+            z-index: 99;
+            font-size: 18px;
+            border: none;
+            outline: none;
+            background-color: #555;
+            color: white;
+            cursor: pointer;
+            padding: 15px;
+            border-radius: 4px;
+        }
+
+        #back-to-top-btn:hover {
+            background-color: #333;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <h1>Carpenter Services</h1>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li class="dropdown">
+                <a href="#bedroom">Workshop</a>
+                <div class="dropdown-content">
+                    <a href="#bedroom">Bedroom</a>
+                    <a href="#kitchen">Kitchen</a>
+                    <a href="#builtcabinet">Cabinets</a>
+                    <a href="#doors">Doors</a>
+                    <a href="#wooden">Wooden Items</a>
+                </div>
+            </li>
+            </ul>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="hero-text">
+            <h1>Crafting Beautiful Woodwork for Your Home</h1>
+            <p>Expert carpentry services for custom furniture, cabinetry, and repairs.</p>
+        </div>
+    </header>
+
+    <section id="services" class="services">
+  <h2>Our Services</h2>
+  <ul>
+    <li>
+      <img src="https://tse1.mm.bing.net/th/id/OIP.6KonixFBQ9siVuIp44oi2QHaEJ?pid=Api&P=0&h=180" alt="Custom Furniture">
+      <h3>Custom Furniture</h3>
+      <p>Handcrafted furniture tailored to your needs.</p>
+    </li>
+    <li>
+      <img src="https://tse2.mm.bing.net/th/id/OIP.mw4qYDdKZ__fV4ICX4iDsQHaEK?pid=Api&P=0&h=180" alt="Cabinetry">
+      <h3>Cabinetry</h3>
+      <p>High-quality custom cabinets for kitchens, bathrooms, and more.</p>
+    </li>
+    <li>
+      <img src="https://tse1.mm.bing.net/th/id/OIP.Sd-NSndld5DqaVwwY11U0wHaE-?pid=Api&P=0&h=180" alt="Home Repairs">
+      <h3>Home Repairs</h3>
+      <p>Professional wood repairs for furniture and structures.</p>
+    </li>
+    <li>
+      <img src="https://housely.com/wp-content/uploads/2016/10/EarthwoodEvolutions_Legacy_Tigerwood_MochaAccents_34.jpg" alt="Outdoor Decks">
+      <h3>Outdoor Decks</h3>
+      <p>Beautiful wooden decks and outdoor structures built to last.</p>
+    </li>
+  </ul>
+</section>
+
+
+    <section id="portfolio" class="portfolio">
+        <h2>Our Portfolio</h2>
+        <div class="gallery">
+            <div class="image-container">
+                <img src="https://images.custommade.com/WnZ9HX3KfZfFJ60JN1PhPaszWzg=/custommade-photosets/55311/55311.1128637.jpg" alt="Portfolio Image 1" onclick="openModal(this.src)">
+                <img src="https://tse2.mm.bing.net/th/id/OIP.V3puGWUaNUrXkJ1_g80FpgHaEK?pid=Api&P=0&h=180" alt="Portfolio Image 2" onclick="openModal(this.src)">
+                <img src="https://tse4.mm.bing.net/th/id/OIP.EAJ6eX_VJoX6Kz1i6mtM-gHaEK?pid=Api&P=0&h=180" alt="Portfolio Image 3" onclick="openModal(this.src)">
+                <img src="https://tse4.mm.bing.net/th/id/OIP.VRFh-bv3JNldHVlE0v5nQAHaFP?pid=Api&P=0&h=180" alt="Portfolio Image 4" onclick="openModal(this.src)">
+                <img src="https://freedesignfile.com/upload/2016/12/Bedroom-design-HD-pictures-07.jpg" alt="Portfolio Image 5" onclick="openModal(this.src)">
+            </div>
+        </div>
+    </section>
+
+    <section id="bedroom" class="workshop">
+        <h2>Bedroom</h2>
+        <div class="workshop-gallery">
+            <div class="image-container">
+                <img src="https://tse4.mm.bing.net/th/id/OIP.P0d35tE7ghV6yqJ5uLKpjQHaE8?pid=Api&P=0&h=180" alt="Bedroom 1" onclick="openModal(this.src)">
+                <img src="https://tse4.mm.bing.net/th/id/OIP.Xbte-FlisiCbBxwwwUCmLQHaE8?pid=Api&P=0&h=180" alt="Bedroom 2" onclick="openModal(this.src)">
+                <img src="https://tse1.mm.bing.net/th/id/OIP.LZvdgtAygp7AycsgrHXK-wHaE7?pid=Api&P=0&h=180" alt="Bedroom 3" onclick="openModal(this.src)">
+                <img src="https://tse1.mm.bing.net/th/id/OIP.lEauz-8SMCNTO3yefsnqmAHaFj?pid=Api&P=0&h=180" alt="Bedroom 4" onclick="openModal(this.src)">
+                <img src="https://tse2.mm.bing.net/th/id/OIP._RRyebDhnn_ooNxSW2HJrQHaE8?pid=Api&P=0&h=180" alt="Bedroom 5" onclick="openModal(this.src)">
+                <img src="https://tse4.mm.bing.net/th/id/OIP.1P314gUtSYSiB1MMTpUdDQHaFF?pid=Api&P=0&h=180" alt="Bedroom 6" onclick="openModal(this.src)">
+            </div>
+        </div>
+    </section>
+
+    <section id="kitchen" class="workshop">
+        <h2>Kitchen</h2>
+        <div class="workshop-gallery">
+            <div class="image-container">
+                <img src="https://tse4.mm.bing.net/th/id/OIP.P3-ELsog6ace4GE_0ipttwHaFj?pid=Api&P=0&h=180" alt="Kitchen 1" onclick="openModal(this.src)">
+                <img src="https://tse3.mm.bing.net/th/id/OIP.Qa4SEglBgRePk2h58h5DrgHaE7?pid=Api&P=0&h=180" alt="Kitchen 2" onclick="openModal(this.src)">
+                <img src="https://tse3.mm.bing.net/th/id/OIP.g9axPv9OJDAV_Atxjr1a4gHaE7?pid=Api&P=0&h=180" alt="Kitchen 3" onclick="openModal(this.src)">
+                <img src="https://tse3.mm.bing.net/th/id/OIP.JCXHJneTsmBAfTvBHVek8AHaF-?pid=Api&P=0&h=180" alt="Kitchen 4" onclick="openModal(this.src)">
+                <img src="https://tse4.mm.bing.net/th/id/OIP.zJdCk5tMyIt1goUp8h_kagHaFB?pid=Api&P=0&h=180" alt="Kitchen 5" onclick="openModal(this.src)">
+                <img src="https://tse2.mm.bing.net/th/id/OIP.9Gq4BwhXpmn5oUIoxFkPAQHaE8?pid=Api&P=0&h=180" alt="Kitchen 6" onclick="openModal(this.src)">
+            </div>
+        </div>
+    </section>
+
+    <section id="builtcabinet" class="workshop">
+        <h2>Built-in Cabinets</h2>
+        <div class="workshop-gallery">
+            <div class="image-container">
+                <img src="https://tse3.mm.bing.net/th/id/OIP.f3A-ySxjQLZY00rDjiUUlAHaE7?pid=Api&P=0&h=180" alt="Cabinet 1" onclick="openModal(this.src)">
+                <img src="https://tse1.mm.bing.net/th/id/OIP.uL1DWYqY3u7Jk3iN_QzLzwHaFj?pid=Api&P=0&h=180" alt="Cabinet 2" onclick="openModal(this.src)">
+                <img src="https://tse1.mm.bing.net/th/id/OIP.tBcWHS-pzek5KVqsZC5AQQHaG9?pid=Api&P=0&h=180" alt="Cabinet 3" onclick="openModal(this.src)">
+                <img src="https://tse3.mm.bing.net/th/id/OIP.4PCUFpB3_R027moylVmUHgHaJT?pid=Api&P=0&h=180" alt="Cabinet 4" onclick="openModal(this.src)">
+                <img src="https://tse2.mm.bing.net/th/id/OIP.m90zZHHC7EgeVW-uGgfatQHaJx?pid=Api&P=0&h=180" alt="Cabinet 5" onclick="openModal(this.src)">
+                <img src="https://tse1.mm.bing.net/th/id/OIP.hcvUuDgqmrEUZCvQisnK0AHaEd?pid=Api&P=0&h=180" alt="Cabinet 6" onclick="openModal(this.src)">
+            </div>
+        </div>
+    </section>
+
+    <section id="doors" class="workshop">
+        <h2>Doors</h2>
+        <div class="workshop-gallery">
+            <div class="image-container">
+                <img src="https://tse4.mm.bing.net/th/id/OIP.D6hrINuXoA4uiO2Qdv-3OgHaFj?pid=Api&P=0&h=180" alt="Door 1" onclick="openModal(this.src)">
+                <img src="https://tse3.mm.bing.net/th/id/OIP.wJF-qirSRo5cQw2VdCOt7wHaHa?pid=Api&P=0&h=180" alt="Door 2" onclick="openModal(this.src)">
+                <img src="https://tse4.mm.bing.net/th/id/OIP.DmpOQ36E8XGn3SFmiF_zsQHaGn?pid=Api&P=0&h=180" alt="Door 3" onclick="openModal(this.src)">
+                <img src="https://tse4.mm.bing.net/th/id/OIP.sdino10nqP4WYVU7vUpLawHaEK?pid=Api&P=0&h=180" alt="Door 4" onclick="openModal(this.src)">
+                <img src="https://tse4.mm.bing.net/th?id=OIF.B%2fp8MgNxJItrZXSL%2fxGaZw&pid=Api&P=0&h=180" alt="Door 5" onclick="openModal(this.src)">
+                <img src="https://tse1.mm.bing.net/th/id/OIP.J48SBNzSSSEu5Kw0P9D4VgHaEK?pid=Api&P=0&h=180" alt="Door 6" onclick="openModal(this.src)">
+            </div>
+        </div>
+    </section>
+
+    <section id="wooden" class="workshop">
+        <h2>Wooden Items</h2>
+        <div class="workshop-gallery">
+            <div class="image-container">
+                <img src="https://tse3.mm.bing.net/th/id/OIP.i1hxbCKyo68P7YTvRj5gHwHaEU?pid=Api&P=0&h=180" alt="Wooden Item 1" onclick="openModal(this.src)">
+                <img src="https://tse1.mm.bing.net/th/id/OIP.R0N4CR-64zUMvu_aYOHLdwHaFA?pid=Api&P=0&h=180" alt="Wooden Item 2" onclick="openModal(this.src)">
+                <img src="https://tse3.mm.bing.net/th/id/OIP.uowIafCFkQeHOz60XfAqkgHaEJ?pid=Api&P=0&h=180" alt="Wooden Item 3" onclick="openModal(this.src)">
+                <img src="https://tse4.mm.bing.net/th/id/OIP.2xtXNLsgGeZc9Z8RRfdy4QHaEK?pid=Api&P=0&h=180" alt="Wooden Item 4" onclick="openModal(this.src)">
+                <img src="https://tse3.mm.bing.net/th/id/OIP.ryxkLB0B32IV3CNKfs1RKgHaFj?pid=Api&P=0&h=180" alt="Wooden Item 5" onclick="openModal(this.src)">
+                <img src="https://tse4.mm.bing.net/th/id/OIF.PU9163wxUh1NVNaXCTnroA?pid=Api&P=0&h=180" alt="Wooden Item 6" onclick="openModal(this.src)">
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2024 Carpenter Services</p>
+        <p>Call us at: <a href="tel:7739232121">7739232121</a></p>
+        <p>WhatsApp us: <a href="https://wa.me/7739232121" target="_blank">7739232121</a></p>
+    </footer>
+
+    <div id="imageModal" class="modal">
+        <span class="modal-close" onclick="closeModal()">&times;</span>
+        <img class="modal-content" id="modalImage">
+    </div>
+
+    <button onclick="scrollToTop()" id="back-to-top-btn" title="Go to top">↑</button>
+
+    <script>
+        // --- Image Modal Functions ---
+        const modal = document.getElementById('imageModal');
+        const modalImg = document.getElementById('modalImage');
+        function openModal(src) { modal.style.display = "flex"; modalImg.src = src; }
+        function closeModal() { modal.style.display = "none"; }
+
+        // --- Back to Top Button Functions ---
+        const backToTopButton = document.getElementById('back-to-top-btn');
+        window.onscroll = function() { scrollFunction() };
+        function scrollFunction() {
+            if (document.body.scrollTop > 100 || document.documentElement.scrollTop > 100) {
+                backToTopButton.style.display = "block";
+            } else { backToTopButton.style.display = "none"; }
+        }
+        function scrollToTop() { document.body.scrollTop = 0; document.documentElement.scrollTop = 0; }
+    </script>
+</body>
+
+</html>
